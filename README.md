@@ -1,4 +1,4 @@
-CleanSphere – Data Cleaning and Preprocessing System
+[Mall_Customers.csv](https://github.com/user-attachments/files/36265732/Mall_Customers.csv)[Mall_Customers.csv](https://github.com/user-attachments/files/36265723/Mall_Customers.csv)CleanSphere – Data Cleaning and Preprocessing System
 Author: Pranith Boorla
 Internship: Elevate Labs – Data Analyst Internship
 Task: Task 1 – Data Cleaning and Preprocessing
@@ -82,6 +82,11 @@ Use the Download Center to export the working dataset as CSV or Excel and downlo
 
 5. Dataset
 The project was demonstrated using the Mall Customer Segmentation dataset from Kaggle. It includes customer ID, gender, age, annual income, and spending score.
+Dataset that i took from kaggle.
+
+[Mall_Customers.csv](https://github.com/user-attachments/files/36265742/Mall_Customers.csv)
+
+
 
 The supplied sample has 200 rows and 5 columns. It contains no missing values or duplicate rows, as shown in the Data Overview and Missing Value Handling screenshots. Separate test data with deliberately introduced data-quality issues should be used to exercise cleaning operations that the original sample does not contain.
 
