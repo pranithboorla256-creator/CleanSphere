@@ -1,9 +1,7 @@
 [Mall_Customers.csv](https://github.com/user-attachments/files/36265732/Mall_Customers.csv)[Mall_Customers.csv](https://github.com/user-attachments/files/36265723/Mall_Customers.csv)
 
 CleanSphere – Data Cleaning and Preprocessing System
-Author: Pranith Boorla
-Internship: Elevate Labs – Data Analyst Internship
-Task: Task 1 – Data Cleaning and Preprocessing
+
 
 1. Project overview
 CleanSphere is a modular Python application built with Streamlit and Pandas. It helps users upload tabular datasets, inspect data quality, apply selected cleaning operations, validate the working dataset, and export cleaned data and reports.
