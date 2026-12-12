@@ -19,7 +19,7 @@ The application keeps the original uploaded dataset separate from the working co
 3. Step-by-step project workflow
 
 Step 1 – Upload a dataset
-
+<img width="1917" height="1030" alt="Screenshot 2026-12-12 223335" src="https://github.com/user-attachments/assets/a1e481cf-e7c6-42ad-a82e-93fa11c690a5" />
 
 Upload a CSV or supported Excel file through the Dataset Upload section. The application reads the file and displays its dimensions. The original upload is preserved separately from the working copy.
 
